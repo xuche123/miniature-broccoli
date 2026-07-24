@@ -1,0 +1,98 @@
+{
+  "encoded_at": "2026-07-24T14:01:03.130572",
+  "source_directory": "pdfbox-service-clean",
+  "files": {
+    "file0001.txt": {
+      "original_path": "pom.xml",
+      "size": 2857
+    },
+    "file0002.txt": {
+      "original_path": "README.md",
+      "size": 4734
+    },
+    "file0003.txt": {
+      "original_path": "src/main/resources/application.yml",
+      "size": 301
+    },
+    "file0004.txt": {
+      "original_path": "src/main/resources/templates.yml",
+      "size": 2435
+    },
+    "file0005.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/PdfboxServiceApplication.java",
+      "size": 450
+    },
+    "file0006.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/TemplateNotFoundException.java",
+      "size": 460
+    },
+    "file0007.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/FillReportRequest.java",
+      "size": 414
+    },
+    "file0008.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/UnknownTemplateFieldException.java",
+      "size": 832
+    },
+    "file0009.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/ResolvedTemplate.java",
+      "size": 410
+    },
+    "file0010.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/PdfReportService.java",
+      "size": 6381
+    },
+    "file0011.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/PdfTemplateProperties.java",
+      "size": 2561
+    },
+    "file0012.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/TemplateRegistry.java",
+      "size": 5855
+    },
+    "file0013.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/ReportController.java",
+      "size": 1215
+    },
+    "file0014.txt": {
+      "original_path": "src/main/java/com/xuche/pdfboxservice/pdf/InvalidFieldValueException.java",
+      "size": 1146
+    },
+    "file0015.txt": {
+      "original_path": "src/main/resources/templates/certificate.pdf",
+      "size": 1508
+    },
+    "file0016.txt": {
+      "original_path": "src/main/resources/templates/report.pdf",
+      "size": 1372
+    },
+    "file0017.txt": {
+      "original_path": "src/test/java/com/xuche/pdfboxservice/PdfboxServiceApplicationTests.java",
+      "size": 225
+    },
+    "file0018.txt": {
+      "original_path": "src/test/java/com/xuche/pdfboxservice/pdf/ReportControllerTest.java",
+      "size": 3415
+    },
+    "file0019.txt": {
+      "original_path": "src/test/java/com/xuche/pdfboxservice/pdf/ReportTemplateGenerator.java",
+      "size": 9801
+    },
+    "file0020.txt": {
+      "original_path": "src/test/java/com/xuche/pdfboxservice/pdf/TemplateRegistryTest.java",
+      "size": 6158
+    },
+    "file0021.txt": {
+      "original_path": "src/test/java/com/xuche/pdfboxservice/pdf/PdfReportServiceTest.java",
+      "size": 8603
+    },
+    "file0022.txt": {
+      "original_path": "src/test/resources/templates/acroform.pdf",
+      "size": 690
+    },
+    "file0023.txt": {
+      "original_path": "src/test/resources/templates/bare.pdf",
+      "size": 840
+    }
+  }
+}
